@@ -1,0 +1,115 @@
+@font-face {
+    font-family: 'OnePieceFont';
+    src: url('/fonts/one_piece_font.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+}
+
+.one-piece {
+    font-family: OnePieceFont;
+}
+
+.hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(13, 110, 253, 0.08), rgba(255, 193, 7, 0.06));
+}
+
+.feature-icon {
+    font-size: 2.2rem;
+}
+
+.card img {
+    object-fit: cover;
+    width: 100%;
+}
+
+footer {
+    background: #000000;
+    color: #fff;
+}
+
+#cards .card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#cards .card:hover {
+    transform: scale(1.05);
+    /* увеличение на 5% */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    /* мягкая тень */
+}
+
+
+
+.arch-row {
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #0e0c0c;
+}
+
+.arch-title {
+    font-weight: 600;
+}
+
+.arch-episodes {
+    text-align: center;
+    color: #555;
+}
+
+.arch-about {
+    color: #333;
+    background-color: #f1e0d2;
+}
+
+
+
+
+.wanted-accordion {
+    border: 2px solid #6b4f33;
+    color: #4b3621;
+    font-family: 'Old Standard TT', 'Times New Roman', serif;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 1rem;
+    border-radius: 0;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.2);
+    background-color: #987649;
+}
+
+
+.wanted-accordion-header button {
+    background-color: #E2D3BE !important;
+    color: #3c2f2f !important;
+    font-weight: bold;
+    border: 1px solid #6b4f33;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.wanted-accordion-header button:hover,
+.wanted-accordion-header button:focus {
+    background-color: #eadfc8 !important;
+    color: #3c2f2f !important;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.2);
+    border: 1px solid #6b4f33;
+}
+
+.accordion-button:not(.collapsed)::after {
+    filter: invert(100%) hue-rotate(180deg) brightness(0%);
+}
+
+
+.wanted-accordion-body {
+    background-color: #ecdfc7;
+    color: #4b3621;
+    border-top: 1px solid #6b4f33;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+.accordion-item{
+    background-color: #f1e0d2;    
+}

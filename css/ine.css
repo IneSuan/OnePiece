@@ -1,0 +1,13 @@
+:root {
+  --main-color: #FFF0F5;
+  --text-color: #333;
+}
+
+body {
+  background-color: var(--main-color);
+  color: var(--text-color);
+}
+
+.week {
+  width: 13%;         /* или конкретная ширина */
+}
